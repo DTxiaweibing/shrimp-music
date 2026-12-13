@@ -1,11 +1,12 @@
 {
   "config": {
-    "marquee_notice": "【今晚 20:00】云杨老师 VIP 直播：亚硝酸盐急救！提前 10 分钟进场，暖场视频有惊喜！",
+    "public_domain": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev",
+    "marquee_notice": "【今晚 20:00】云杨老师 VIP 直播：亚硝酸盐急救！提前 10 分钟进场看暖场视频！",
     "live_start_timestamp": 1716206400, 
     "live_end_timestamp": 1716211800,  
     "warmup_start_offset": 10,
-    "warmup_video_url": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev/videos/warmup.mp4",
-    "live_video_url": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev/videos/live_01.mp4"
+    "warmup_video_url": "暖场视频.mp4",
+    "live_video_url": "正式直播视频.mp4"
   },
   "categories": {
     "水产必学班": [
@@ -14,6 +15,9 @@
     ],
     "VIP 专属": [
       "VIP 01. 核心机密.mp3"
+    ],
+    "进阶提高班": [
+      "进阶 01. 弧菌控制.mp3"
     ]
   }
 }
