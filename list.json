@@ -1,10 +1,10 @@
 {
   "config": {
     "public_domain": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev",
-    "marquee_notice": "【今天 02:26】云杨老师 VIP 直播：亚硝酸盐急救！已进暖场，1 小时后正式开始！",
-    "live_start_timestamp": 1797186378, 
-    "live_end_timestamp": 1797191778,  
-    "warmup_start_offset": 60,
+    "marquee_notice": "云杨老师 VIP 直播：亚硝酸盐急救！正在直播中！",
+    "live_start_timestamp": 1797186791, 
+    "live_end_timestamp": 1797190391,  
+    "warmup_start_offset": 30,
     "warmup_video_url": "暖场视频.mp4",
     "live_video_url": "直播视频.mp4"
   },
