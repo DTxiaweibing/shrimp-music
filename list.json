@@ -1,12 +1,12 @@
 {
   "config": {
     "public_domain": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev",
-    "marquee_notice": "【今天 15:34】云杨老师 VIP 直播：亚硝酸盐急救！已进暖场，1 小时后正式开始！",
-    "live_start_timestamp": 1797147285, 
-    "live_end_timestamp": 1797152685,  
+    "marquee_notice": "【今天 02:26】云杨老师 VIP 直播：亚硝酸盐急救！已进暖场，1 小时后正式开始！",
+    "live_start_timestamp": 1797186378, 
+    "live_end_timestamp": 1797191778,  
     "warmup_start_offset": 60,
     "warmup_video_url": "暖场视频.mp4",
-    "live_video_url": "VIP第01课  虾的分类，如何判断南美白对虾是否发病.mp4"
+    "live_video_url": "Pictures/Users/视频编辑/VID_20261213_154434.mp4"
   },
   "categories": {
     "水产必学班": [
