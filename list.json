@@ -1,23 +1,47 @@
 {
-  "config": {
-    "public_domain": "https://pub-29c7b25dc0104636b6c7ecd15f4b1b07.r2.dev",
-    "marquee_notice": "【明天 20:00】云杨老师 VIP 直播：亚硝酸盐急救！提前 30 分钟进场看暖场视频！",
-    "live_start_timestamp": 1797207300, 
-    "live_end_timestamp": 1797211020,  
-    "warmup_start_offset": 30,
-    "warmup_video_url": "暖场视频.mp4",
-    "live_video_url": "直播视频.mp4"
+  "version": 3,
+  "updated_at": 1797408582,
+  "marquee": {
+    "text": "测试直播预告：稍后有直播",
+    "lead_seconds": 600,
+    "interval_min": 3,
+    "interval_max": 5
   },
-  "categories": {
-    "水产必学班": [
-      "水产必学班 17.1 (有效氯).mp3",
-      "必学班 18.2 (水质管理).mp3"
-    ],
-    "VIP 专属": [
-      "VIP 01. 核心机密.mp3"
-    ],
-    "进阶提高班": [
-      "进阶 01. 弧菌控制.mp3"
+  "carousel": {
+    "start_timestamp": 1797408552,
+    "playlist": [
+      {
+        "track": 1,
+        "file": "水产必学班/对虾养殖中后期亚硝酸盐控制.mp3",
+        "duration": 915
+      },
+      {
+        "track": 2,
+        "file": "水产必学班/对虾放苗前养殖池水质的处理.mp3",
+        "duration": 115
+      },
+      {
+        "track": 3,
+        "file": "水产必学班/水产必学班 17.1 (有效氯).mp3",
+        "duration": 681
+      },
+      {
+        "track": 4,
+        "file": "水产必学班/通过体色判断虾病.mp3",
+        "duration": 582
+      }
     ]
-  }
+  },
+  "sessions": [
+    {
+      "id": "test-1",
+      "title": "测试直播",
+      "warmup_start": 4102444800,
+      "main_start": 4102446600,
+      "main_end": 4102450200,
+      "warmup_video": "水产养殖学/暖场视频.mp4",
+      "main_video": "直播视频.mp4",
+      "cooldown_video": "直播视频.mp4"
+    }
+  ]
 }
