@@ -1,6 +1,6 @@
 {
-  "version": 12,
-  "updated_at": 1797508722,
+  "version": 13,
+  "updated_at": 1797510600,
   "marquee": {
     "text": "今晚直播测试，提前 10 分钟预告，欢迎围观",
     "lead_seconds": 600,
@@ -32,16 +32,5 @@
       }
     ]
   },
-  "sessions": [
-    {
-      "id": "test-full-flow-6",
-      "title": "完整流程测试直播",
-      "warmup_start": 1797508842,
-      "main_start": 1797509022,
-      "main_end": 1797510522,
-      "warmup_video": "水产必学班/暖场视频.mp4",
-      "main_video": "直播视频.mp4",
-      "cooldown_video": "直播视频.mp4"
-    }
-  ]
+  "sessions": []
 }
