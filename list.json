@@ -1,6 +1,6 @@
 {
-  "version": 8,
-  "updated_at": 1797505578,
+  "version": 9,
+  "updated_at": 1797506328,
   "marquee": {
     "text": "今晚 20:00 直播测试，提前 10 分钟预告，欢迎围观",
     "lead_seconds": 600,
@@ -8,7 +8,7 @@
     "interval_max": 1
   },
   "carousel": {
-    "start_timestamp": 1797505548,
+    "start_timestamp": 1797506298,
     "playlist": [
       {
         "track": 1,
@@ -34,11 +34,11 @@
   },
   "sessions": [
     {
-      "id": "test-full-flow-2",
+      "id": "test-full-flow-3",
       "title": "完整流程测试直播",
-      "warmup_start": 1797505698,
-      "main_start": 1797505878,
-      "main_end": 1797506178,
+      "warmup_start": 1797506448,
+      "main_start": 1797506688,
+      "main_end": 1797507048,
       "warmup_video": "水产养殖学/暖场视频.mp4",
       "main_video": "直播视频.mp4",
       "cooldown_video": "直播视频.mp4"
