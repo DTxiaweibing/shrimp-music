@@ -1,14 +1,14 @@
 {
-  "version": 6,
-  "updated_at": 1797480011,
+  "version": 7,
+  "updated_at": 1797505336,
   "marquee": {
-    "text": "今晚 20:00 直播测试，提前 10 分钟预告，欢迎围观",
-    "lead_seconds": 600,
+    "text": "今晚 20:00 直播测试，提前 5 分钟预告，欢迎围观",
+    "lead_seconds": 300,
     "interval_min": 1,
     "interval_max": 1
   },
   "carousel": {
-    "start_timestamp": 1797479981,
+    "start_timestamp": 1797505306,
     "playlist": [
       {
         "track": 1,
@@ -34,11 +34,11 @@
   },
   "sessions": [
     {
-      "id": "test-marquee-3",
-      "title": "跑马灯测试直播",
-      "warmup_start": 1797480311,
-      "main_start": 1797480311,
-      "main_end": 1797483911,
+      "id": "test-full-flow-1",
+      "title": "完整流程测试直播",
+      "warmup_start": 1797505396,
+      "main_start": 1797505516,
+      "main_end": 1797505756,
       "warmup_video": "水产养殖学/暖场视频.mp4",
       "main_video": "直播视频.mp4",
       "cooldown_video": "直播视频.mp4"
