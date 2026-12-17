@@ -1,6 +1,6 @@
 {
-  "version": 13,
-  "updated_at": 1797510600,
+  "version": 14,
+  "updated_at": 1797511248,
   "marquee": {
     "text": "今晚直播测试，提前 10 分钟预告，欢迎围观",
     "lead_seconds": 600,
@@ -32,5 +32,16 @@
       }
     ]
   },
-  "sessions": []
+  "sessions": [
+    {
+      "id": "diag-small-video",
+      "title": "诊断：小视频",
+      "warmup_start": 1797511128,
+      "main_start": 1797511188,
+      "main_end": 1797518448,
+      "warmup_video": "水产必学班/暖场视频.mp4",
+      "main_video": "水产必学班/暖场视频.mp4",
+      "cooldown_video": ""
+    }
+  ]
 }
