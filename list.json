@@ -1,6 +1,6 @@
 {
-  "version": 15,
-  "updated_at": 1797600697,
+  "version": 16,
+  "updated_at": 1797600954,
   "marquee": {
     "text": "欢迎来到水产必学班直播测试：暖场进行中，正片马上开始，欢迎围观！",
     "lead_seconds": 300,
@@ -8,7 +8,7 @@
     "interval_max": 1
   },
   "carousel": {
-    "start_timestamp": 1797600637,
+    "start_timestamp": 1797600894,
     "playlist": [
       {
         "track": 1,
@@ -24,16 +24,31 @@
         "track": 3,
         "file": "水产必学班/通过体色判断虾病.mp3",
         "duration": 582
+      },
+      {
+        "track": 4,
+        "file": "水产必学班/第001集_四大原因总纲.mp3",
+        "duration": 276
+      },
+      {
+        "track": 5,
+        "file": "水产必学班/第002集_三阶段总纲.mp3",
+        "duration": 240
+      },
+      {
+        "track": 6,
+        "file": "水产必学班/第003集_清塘.mp3",
+        "duration": 182
       }
     ]
   },
   "sessions": [
     {
-      "id": "welcome-flow-15",
+      "id": "welcome-flow-16",
       "title": "欢迎来到直播测试",
-      "warmup_start": 1797600667,
-      "main_start": 1797600847,
-      "main_end": 1797601147,
+      "warmup_start": 1797600924,
+      "main_start": 1797601104,
+      "main_end": 1797601404,
       "warmup_video": "水产必学班/暖场视频.mp4",
       "main_video": "水产必学班/暖场视频.mp4",
       "cooldown_video": "水产必学班/散场视频.avi"
