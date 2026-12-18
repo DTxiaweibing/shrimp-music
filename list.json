@@ -1,32 +1,27 @@
 {
-  "version": 14,
-  "updated_at": 1797511248,
+  "version": 15,
+  "updated_at": 1797600697,
   "marquee": {
-    "text": "今晚直播测试，提前 10 分钟预告，欢迎围观",
-    "lead_seconds": 600,
+    "text": "欢迎来到水产必学班直播测试：暖场进行中，正片马上开始，欢迎围观！",
+    "lead_seconds": 300,
     "interval_min": 1,
     "interval_max": 1
   },
   "carousel": {
-    "start_timestamp": 1797508692,
+    "start_timestamp": 1797600637,
     "playlist": [
       {
         "track": 1,
-        "file": "水产必学班/对虾养殖中后期亚硝酸盐控制.mp3",
-        "duration": 915
-      },
-      {
-        "track": 2,
         "file": "水产必学班/对虾放苗前养殖池水质的处理.mp3",
         "duration": 115
       },
       {
-        "track": 3,
+        "track": 2,
         "file": "水产必学班/水产必学班 17.1 (有效氯).mp3",
         "duration": 681
       },
       {
-        "track": 4,
+        "track": 3,
         "file": "水产必学班/通过体色判断虾病.mp3",
         "duration": 582
       }
@@ -34,14 +29,14 @@
   },
   "sessions": [
     {
-      "id": "diag-small-video",
-      "title": "诊断：小视频",
-      "warmup_start": 1797511128,
-      "main_start": 1797511188,
-      "main_end": 1797518448,
+      "id": "welcome-flow-15",
+      "title": "欢迎来到直播测试",
+      "warmup_start": 1797600667,
+      "main_start": 1797600847,
+      "main_end": 1797601147,
       "warmup_video": "水产必学班/暖场视频.mp4",
       "main_video": "水产必学班/暖场视频.mp4",
-      "cooldown_video": ""
+      "cooldown_video": "水产必学班/散场视频.avi"
     }
   ]
 }
