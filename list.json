@@ -1,6 +1,6 @@
 {
-  "version": 27,
-  "updated_at": 1797698471,
+  "version": 28,
+  "updated_at": 1797700113,
   "marquee": {
     "text": "欢迎来到水产必学班直播测试：暖场进行中，正片马上开始，欢迎围观！",
     "lead_seconds": 300,
@@ -8,7 +8,7 @@
     "interval_max": 1
   },
   "carousel": {
-    "start_timestamp": 1797698471,
+    "start_timestamp": 1797700113,
     "playlist": [
       {
         "track": 1,
@@ -44,11 +44,11 @@
   },
   "sessions": [
     {
-      "id": "welcome-flow-27",
+      "id": "welcome-flow-28",
       "title": "欢迎来到直播测试",
-      "warmup_start": 1797698651,
-      "main_start": 1797698767,
-      "main_end": 1797702349,
+      "warmup_start": 1797700293,
+      "main_start": 1797700409,
+      "main_end": 1797703991,
       "warmup_video": "水产必学班/暖场视频_低码.mp4",
       "main_video": "直播视频.mp4",
       "cooldown_video": "水产必学班/散场视频.mp4"
